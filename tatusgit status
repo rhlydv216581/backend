@@ -1,0 +1,12 @@
+* [33m0f7f168[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;32mbackup-before-sync[m[33m)[m Update backend and gitignore
+* [33m138654c[m initial commit is working or not
+* [33m5f33a89[m Update backend and gitignore
+* [33m079f291[m Add gitignore and remove node_modules
+* [33m073a0c1[m Stop tracking node_modules
+* [33mc0c5cb7[m Update current backend code
+* [33mc875bf8[m initial commit
+* [33m6e20449[m commit ho rahi hai
+* [33maaf3b3b[m day9 CRUD operations
+* [33m3e6d06b[m  i do crud operation using datqbasded
+[31m|[m * [33m7ba9e9d[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Delete day6/node_modules directory
+[31m|[m * [33m248f0e1[m Delete day9/node_modules directory
