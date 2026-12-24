@@ -1,0 +1,41 @@
+.home {
+  width: 100%;
+  min-height: 100vh;
+  padding: 3rem;
+  background: #0f172a;
+  color: #f8fafc;
+
+  .information {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: 1.5rem;
+
+    .notes {
+      padding: 1.8rem;
+      background: #1e293b;
+      border: 0.0625rem solid #334155;
+      border-radius: 1rem;
+      transition: all 0.3s ease;
+      cursor: pointer;
+
+      &:hover {
+        transform: translateY(-0.4rem);
+        border-color: #6366f1;
+        box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.3);
+      }
+
+      h1 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #f8fafc;
+        margin-bottom: 0.8rem;
+      }
+
+      p {
+        font-size: 1rem;
+        line-height: 1.7;
+        color: #94a3b8;
+      }
+    }
+  }
+}
