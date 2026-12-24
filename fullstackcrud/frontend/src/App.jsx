@@ -1,9 +1,14 @@
 import React, { useEffect, useState } from 'react'
+import {useForm} from 'react-hook-form'
 import axios from 'axios'
 import "./App.scss"
 const App = () => {
  const [notes , setnotes ]=useState([]);
-async function apicall() {
+
+const {register,reset,handleSubmit,formState:{error}
+}= useForm()
+
+ async function apicall() {
   try {
     console.log("API calling...");
 
@@ -19,16 +24,30 @@ newnotes
     console.log("API Error:", error.message);
   }
 }
+
  useEffect(() => {
 // console.log(apicall());
 console.log("hello");
 
   apicall()
  }, [])
- 
+ const onSubmit = async (data) => {
+   await axios.post("http://localhost:3000/notes",data)
+   apicall()
+  reset()
+};
   return (
     <div className='home'>
-      
+   <form onSubmit={handleSubmit(onSubmit)}>
+        <input {...register("title",{
+          required : " plz enter title"
+        })}  />
+        <input {...register("desprection",{
+          title : "desprection tho likha "
+        })}/>
+        <button type="submit">Submited</button>
+    
+      </form>
       <div className="information">
         {notes.map((item)=>(
           <div className="notes">
