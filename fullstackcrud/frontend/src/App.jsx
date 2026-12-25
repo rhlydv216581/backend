@@ -31,6 +31,11 @@ console.log("hello");
 
   apicall()
  }, [])
+ async function deletehandle (id) {
+  console.log(id);
+  await axios.delete(`http://localhost:3000/notes/${id}`)
+  apicall()
+ }
  const onSubmit = async (data) => {
    await axios.post("http://localhost:3000/notes",data)
    apicall()
@@ -54,6 +59,8 @@ console.log("hello");
 
             <h1> {item.title} </h1> 
             <p>{item.desprection}</p>
+          <button onClick={()=> deletehandle(item._id)}>Delete</button>
+          <button >Update</button>
           </div>
         ))}
         

@@ -1,7 +1,10 @@
 const express = require('express')
+const cors = require("cors");
 const app = express();
 app.use(express.json())
+app.use(cors());
 
+//  ceose install karu  ye allow karta hai ki mai cross ya koi bhi website sa request lenna ka magar develoment mai bus  apan wesie sa he aana denaga  sa he aana denna ga 
 const notesmodul = require("../module/user.mod")
 app.post("/notes", async (req,res)=>{
 const {title ,desprection } = req.body;
